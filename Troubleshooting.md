@@ -21,6 +21,8 @@ Before investigating a specific issue, try these basic steps:
 
 If the issue continues, use the sections below.
 
+For coordinated analysis, begin with [[Diagnostics Center]]. For Linux mod deployment and Nexus download problems, see [[Linux Mod Manager]] and [[Nexus Mods Integration]]. For capture-provider problems, see [[Performance Capture]].
+
 ---
 
 # Game Is Missing

@@ -6,6 +6,8 @@ GameAtlas is designed to give you a unified view of your installed PC games whil
 
 This guide covers the basic workflow from installation through selecting and inspecting your first game.
 
+For a current overview of the 2.4 toolset, see [[Features]]. Linux users interested in managed mods should also read [[Linux Mod Manager]] and [[Nexus Mods Integration]].
+
 ---
 
 ## 1. Install GameAtlas

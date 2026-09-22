@@ -1,228 +1,74 @@
 # Roadmap
 
-GameAtlas is under active development.
+GameAtlas is under active development. This page separates completed 2.4 work from features intentionally deferred to later releases.
 
-The roadmap tracks planned improvements, platform parity work, diagnostics, and quality-of-life features that are not yet considered complete.
+## GameAtlas 2.4 status
 
-This page is intentionally separate from [[Features]] so that planned functionality is not confused with functionality that is already available.
+The current 2.4 development line includes:
 
----
+- Windows and Linux Diagnostics Center orchestration.
+- Display, crash, runtime dependency, configuration, launch-failure, background-conflict, and mod-conflict analysis on Linux.
+- Clean Launch and shader-cache workflows on Linux.
+- PresentMon performance capture on Windows and MangoHud performance capture on Linux.
+- Linux managed mod library with safe archive extraction.
+- Enable/disable, priority, conflict handling, profiles, purge/redeploy, verification, repair, metadata, and transactional upgrades.
+- Nexus account testing connection, metadata lookup, `nxm://` handling, downloads, update detection, guided upgrades, quota safeguards, and privacy/security guidance.
+- Signed Linux AppImage release workflow.
 
-## Current Development Focus
+See [[Features]], [[Diagnostics Center]], [[Performance Capture]], [[Linux Mod Manager]], and [[Nexus Mods Integration]].
 
-The current development target is **GameAtlas 2.2**.
+## Remaining 2.4 release work
 
-The primary focus for 2.2 is:
+Before general release:
 
-- Windows feature expansion
-- Linux parity and quality improvements
-- Better performance diagnostics
-- Shader cache management
-- Graphics driver diagnostics
-- Expanded controller information
-- Linux gaming performance controls
-- General UI and reliability fixes
+- Complete packaged Windows and Linux regression testing.
+- Validate cold-start and already-running `nxm://` handling in signed Linux packages.
+- Exercise the Nexus path with both Premium and free-account testing where possible.
+- Prepare the Nexus application review build and supporting material.
+- Replace testing-only personal API-key entry with the approved application connection flow after Nexus registration.
+- Finalize release notes, checksums, signatures, documentation, and upgrade testing.
+- Continue game-specific testing of mod layouts and transactional recovery.
 
----
+## Backlog
 
-# GameAtlas 2.2
+### Mod management
 
-## Windows
+- FOMOD installer support.
+- Nexus Collections support.
+- Broader game-specific deployment rules.
+- Additional archive and installer compatibility testing.
+- Richer dependency and incompatibility metadata.
+- Additional recovery and migration tools.
 
-### Shader Cache Management
+### Linux and handhelds
 
-GameAtlas 2.2 expands shader cache tooling on Windows.
+- Desktop and handheld-oriented profiles.
+- Steam Deck and other handheld validation on physical hardware.
+- Additional immutable-distribution testing.
+- Broader launcher and runtime coverage.
+- Power, thermal, and battery-oriented recommendations.
 
-Planned and in-progress goals include:
+### Diagnostics and performance
 
-- Detecting relevant shader cache locations
-- Distinguishing game-specific and driver-level caches
-- Providing safe cache-clearing workflows
-- Surfacing cache scope before deletion
-- Improving troubleshooting guidance around shader compilation
+- Additional capture comparisons and historical reporting.
+- Deeper controller and virtual-device conflict analysis.
+- Expanded driver and runtime recommendations.
+- More automated but reversible repair workflows.
+- Continued refinement of diagnostic evidence and confidence.
 
-See [[Shader Cache Management]].
+### Library and usability
 
----
+- Additional launcher support.
+- More game-specific rules and aliases.
+- Improved onboarding and contextual help.
+- Accessibility and interface refinements.
 
-### Graphics Driver Diagnostics
+## Scope principles
 
-Graphics driver diagnostics are part of the 2.2 Windows work.
+- Prefer read-only analysis before modification.
+- Preview file changes and preserve recovery paths.
+- Keep user credentials out of persistent storage and logs.
+- Use platform-native workflows rather than forcing Windows behavior onto Linux.
+- Clearly distinguish detected evidence from a confirmed diagnosis.
 
-The goal is to provide better visibility into:
-
-- Installed graphics driver information
-- GPU vendor
-- Driver state
-- Potential graphics driver problems
-- Conditions that may contribute to poor performance or instability
-
-Driver diagnostics are intended to complement [[Performance Diagnostics]] rather than replace vendor driver software.
-
----
-
-### Performance Diagnostics
-
-Performance diagnostics will continue to expand.
-
-Areas of focus include detecting or surfacing likely causes such as:
-
-- Shader compilation
-- VRAM pressure
-- CPU bottlenecks
-- Storage bottlenecks
-- Overlay conflicts
-- Refresh-rate mismatches
-- V-Sync mismatches
-- Incorrect GPU usage
-
-See [[Performance Diagnostics]].
-
----
-
-### Clean Launch Improvements
-
-Clean Launch will continue to gain better recognition of gaming-related background applications.
-
-Future improvements may include:
-
-- Broader overlay detection
-- Better process matching
-- More communication software detection
-- Additional recording and capture applications
-- Improved descriptions of why an application was flagged
-
-See [[Clean Launch]].
-
----
-
-### Controller Diagnostics
-
-Controller support is planned to expand beyond basic connected-device detection.
-
-Potential improvements include:
-
-- Controller conflict detection
-- Steam Input conflict detection
-- Physical vs virtual controller identification
-- Duplicate controller detection
-- Input translation warnings
-- Better multi-controller diagnostics
-
-See [[Controller Detection]].
-
----
-
-# Linux 2.2 Work
-
-Linux is a major development focus for GameAtlas 2.2.
-
-The goal is not to make Linux behave exactly like Windows, but to provide equivalent functionality using tools and workflows that make sense on Linux.
-
----
-
-## Linux Performance Controls
-
-Linux performance tooling previously planned for a later release has been moved into the 2.2 scope.
-
-Areas of focus include:
-
-- MangoHud integration
-- FPS limiting
-- Runtime performance controls
-- Game-specific launch options
-- Relevant environment variables
-- Proton-aware performance configuration
-
-See [[Linux]].
-
----
-
-## MangoHud
-
-GameAtlas aims to make MangoHud easier to use without requiring users to manually construct launch commands.
-
-Possible functionality includes:
-
-- Enabling MangoHud for a selected game
-- Surfacing common overlay options
-- Simplifying performance monitoring
-- Integrating MangoHud with game-specific launch configuration
-
----
-
-## FPS Limiting
-
-GameAtlas will provide easier access to frame-rate limiting on Linux.
-
-This can help users:
-
-- Improve frame pacing
-- Match VRR targets
-- Reduce GPU saturation
-- Lower power consumption
-- Reduce heat and fan noise
-- Maintain more consistent performance
-
----
-
-## Proton-Aware Diagnostics
-
-Linux troubleshooting will continue to gain better awareness of Proton and Wine environments.
-
-Areas of focus include:
-
-- Proton version context
-- Compatibility prefix information
-- DXVK context
-- VKD3D-Proton context
-- Runtime environment variables
-- Prefix-aware file locations
-
----
-
-## Linux Hardware Detection
-
-Hardware detection will continue to be improved across Linux configurations.
-
-This includes better handling of:
-
-- AMD GPUs
-- NVIDIA GPUs
-- Intel GPUs
-- Integrated graphics
-- Multiple GPUs
-- Gaming-focused distributions
-- Immutable systems such as Bazzite
-
----
-
-## Linux UI and Platform Parity
-
-GameAtlas 2.2 also includes Linux quality and parity work.
-
-Areas of focus include:
-
-- Correct platform-specific labels
-- GPU detection reliability
-- Better controller detection
-- Matching Windows UI behavior where appropriate
-- Eliminating Windows-only assumptions
-- Improving error messages
-
----
-
-# Known Issues Planned for Fixes
-
-Some known issues are tracked as part of the current development work.
-
----
-
-## Linux Update Detection
-
-The GitHub Updates area currently has a Linux-specific issue where the expected Linux platform artifact may not be found.
-
-This can result in an error similar to:
-
-```text
-None of the fallback platforms were found in the response platforms object.
+Roadmap priorities may change based on testing, upstream APIs, and user feedback.

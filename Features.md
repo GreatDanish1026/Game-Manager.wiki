@@ -1,301 +1,112 @@
 # Features
 
-GameAtlas combines game discovery, system information, troubleshooting tools, save management, modding resources, and platform-specific gaming utilities into one application.
+This page summarizes functionality available in GameAtlas 2.4. Feature availability depends on the operating system, launcher, installation layout, game engine, and optional tools installed on the system.
 
-This page provides an overview of the major features currently available in GameAtlas.
+## Library and game information
 
----
+- Unified discovery across supported Windows and Linux launchers.
+- Manual game entries for unsupported or unusual installations.
+- Multiple library and secondary-drive support.
+- Installation path, executable, version, architecture, engine, graphics API, launcher, DRM, and anti-cheat context where detectable.
+- PCGamingWiki metadata, known issues, configuration paths, save paths, and compatibility resources.
+- Cover artwork, storage inspection, screenshots, personal ratings, notes, tags, favorites, and play status.
+- RenoDX, Luma, ReShade, Fluffy Mod Manager, and Vortex support discovery.
 
-## Unified Game Library
+See [[Game Detection]], [[Game Information]], [[PCGamingWiki]], and [[RenoDX]].
 
-GameAtlas automatically scans supported game platforms and combines detected games into a single library.
+## Saves and configuration
 
-Depending on the operating system and launcher, GameAtlas can identify:
-
-- Installed games
-- Install locations
-- Executables
-- Store or launcher source
-- Game-specific metadata
-- Version information
-
-For more information, see:
-
-- [[Game Detection]]
-- [[Supported Launchers]]
-
----
-
-## Game Information
-
-Selecting a game opens a detailed view containing information gathered from the local system and supported external resources.
-
-GameAtlas can surface information such as:
-
-- Game title
-- Installation path
-- Executable path
-- Game version
-- Cover artwork
-- Platform or launcher
-- Local game data
-- Relevant compatibility and modding resources
-
-See [[Game Information]].
-
----
-
-## PCGamingWiki Integration
-
-GameAtlas integrates PCGamingWiki information into the game details experience.
-
-This makes it easier to reach useful information such as:
-
-- Configuration locations
-- Save locations
-- Known issues
-- Fixes and workarounds
-- Graphics information
-- Input information
-- Compatibility notes
-
-See [[PCGamingWiki]].
-
----
-
-## RenoDX Detection
-
-For supported titles, GameAtlas checks for RenoDX support and surfaces that information directly in the game details view.
-
-This helps users quickly determine whether a game has a RenoDX implementation available without needing to search manually.
-
-See [[RenoDX]].
-
----
-
-## Vortex Support Detection
-
-GameAtlas can determine whether a game has a supported Vortex extension.
-
-When support is found, GameAtlas can provide direct access to the relevant extension information.
-
-This is particularly useful for players who use Nexus Mods and Vortex for game mod management.
-
-See [[Vortex]].
-
----
-
-## Save Management
-
-GameAtlas includes tools for working with game save data.
-
-Supported workflows can include:
-
-- Detecting save locations
-- Creating backups
-- Restoring backups
-- Managing snapshots
-- Surfacing configuration locations
-- Accessing game-related files more easily
-
-Save behavior may vary depending on the game and operating system.
+- Save and configuration discovery.
+- Local backups, restore points, and snapshots.
+- Proton/Wine path resolution where available.
+- Configuration validation, preview, and recovery safeguards.
 
 See [[Save Management]].
 
----
+## Diagnostics Center
 
-## Clean Launch
+GameAtlas groups read-only analysis and carefully scoped maintenance workflows for:
 
-Clean Launch helps identify background software that may interfere with a game or negatively affect performance.
+- Display and refresh-rate validation.
+- Crash evidence and launch-failure analysis.
+- Runtime dependency checks.
+- Configuration validation.
+- Mod conflicts and DLL inspection.
+- Background application and overlay conflicts.
+- Graphics drivers and shader caches.
+- CPU, GPU, VRAM, memory, storage, and wrong-GPU conditions.
+- Controller conflicts.
+- Proton runtimes, prefixes, and compatibility context.
 
-GameAtlas can look for running software such as:
+See [[Diagnostics Center]], [[Clean Launch]], [[Shader Cache Management]], and [[Performance Diagnostics]].
 
-- Game overlays
-- Recording utilities
-- Monitoring tools
-- Launcher-related background processes
-- Communication software
-- Other applications that may hook into games
+## Performance capture
 
-The goal is to help users quickly identify applications worth closing before launching a game for troubleshooting or benchmarking.
+GameAtlas captures presented-frame data for repeatable comparisons:
 
-See [[Clean Launch]].
+- PresentMon on Windows.
+- MangoHud on Linux.
+- Average FPS, 1% lows, frame-time percentiles, and large-spike analysis.
+- Local raw capture retention.
 
----
+See [[Performance Capture]].
 
-## Shader Cache Management
+## Linux performance and runtime tools
 
-GameAtlas includes shader cache tools intended to simplify shader-related troubleshooting.
+Linux functionality includes:
 
-These tools can help users:
-
-- Identify relevant shader caches
-- Inspect cache locations
-- Clear cached shader data when necessary
-- Understand when shader caches may affect game behavior
-
-Shader cache handling varies by GPU vendor, platform, and game.
-
-See [[Shader Cache Management]].
-
----
-
-## Performance Diagnostics
-
-GameAtlas provides system and game-related diagnostics intended to help identify common performance problems.
-
-Diagnostics can use information such as:
-
-- CPU
-- GPU
-- System memory
-- Storage
-- Display configuration
-- Refresh rate
-- Background applications
-- Graphics configuration
-- GPU usage and selection
-
-GameAtlas is designed to help surface likely causes of issues such as:
-
-- Stuttering
-- Poor frame pacing
-- Unexpectedly low performance
-- Refresh-rate mismatches
-- V-Sync issues
-- Wrong-GPU usage
-- Hardware bottlenecks
-
-See [[Performance Diagnostics]].
-
----
-
-## Hardware Detection
-
-GameAtlas detects gaming-relevant system hardware and uses that information throughout the application.
-
-Detected information can include:
-
-- CPU
-- GPU
-- Installed memory
-- Storage devices
-- Display information
-- Operating system
-- Connected controllers
-
-Hardware information supports several other GameAtlas features, including performance diagnostics and compatibility checks.
-
-See [[Hardware Detection]].
-
----
-
-## Controller Detection
-
-GameAtlas can identify connected game controllers and display them as part of system information.
-
-This can help users confirm whether a controller is visible to the operating system before troubleshooting a game-specific input problem.
-
-Controller-related diagnostics are expected to expand over time.
-
-See [[Controller Detection]].
-
----
-
-## Windows Features
-
-GameAtlas includes functionality designed specifically for Windows gaming environments.
-
-Windows-focused features include areas such as:
-
-- Windows game discovery
-- Executable version detection
-- GPU and hardware inspection
-- Save management
-- Shader cache tools
-- Clean Launch diagnostics
-- Performance troubleshooting
-- Graphics driver diagnostics
-- Controller inspection
-
-Some functionality depends on Windows-specific APIs or filesystem locations.
-
-See [[Windows]].
-
----
-
-## Linux Features
-
-GameAtlas also supports Linux gaming systems, including distributions such as Bazzite.
-
-Linux support includes areas such as:
-
-- Linux game discovery
-- Steam and Proton-related detection
-- Hardware detection
-- Performance information
-- Linux-native gaming diagnostics
-- Gaming runtime integration
-
-Linux feature parity continues to improve as GameAtlas develops.
+- Steam launch-option management.
+- MangoHud setup and verification.
+- FPS limiting and related performance controls.
+- Proton runtime and prefix inspection.
+- Runtime dependency diagnosis.
+- Clean-launch and background-conflict workflows.
+- Shader-cache management.
 
 See [[Linux]].
 
----
+## Linux mod manager
 
-## Settings
+The Linux-only managed mod library supports:
 
-GameAtlas provides application settings that control behavior such as:
+- Per-game staging under `~/Games/VortexMods/<Game Name>/`.
+- Folder, ZIP, RAR, and 7z sources.
+- Safe extraction and deployment previews.
+- Unreal Engine `.pak` routing.
+- Multiple managed mods with enable/disable state.
+- Priority ordering and managed conflict resolution.
+- Profiles.
+- Purge, redeploy, verify, and repair.
+- Metadata, source tracking, and transactional upgrades.
 
-- Startup destination
-- Platform-specific options
-- Interface behavior
-- Other user preferences
+FOMOD installers and Nexus Collections are not currently supported.
 
-See [[Settings]].
+See [[Linux Mod Manager]].
 
----
+## Nexus Mods testing integration
 
-## Cross-Platform Design
+Current testing capabilities include:
 
-GameAtlas is designed around a shared Windows and Linux experience while still allowing each platform to expose the tools that make sense for that operating system.
+- Session-only personal API-key connection.
+- Mod metadata and file-catalog lookup.
+- `nxm://` Mod Manager Download handling.
+- Eligible archive downloads to the selected staging folder.
+- Nexus provenance stored with managed mods.
+- Update detection and guided upgrades.
+- Quota display and rate-limit safeguards.
 
-Some features are universal, while others are platform-specific because Windows and Linux expose different APIs, launchers, file structures, and gaming runtimes.
+See [[Nexus Mods Integration]] and [[Privacy and Security]].
 
-Where possible, GameAtlas aims to present these differences clearly rather than hiding them.
+## Platform distinctions
 
----
+Windows users should use the official Vortex application for full mod management. GameAtlas provides Vortex support discovery and Windows-focused tools such as PresentMon and native system diagnostics.
 
-## Feature Availability
+Linux users receive equivalent diagnostics where practical plus Proton-aware tools, MangoHud capture, and GameAtlas's Linux-only managed mod library.
 
-Not every feature applies to every game.
+See [[Windows]] and [[Linux]].
 
-Availability can depend on factors such as:
+## Limitations
 
-- Operating system
-- Game launcher
-- Game engine
-- Install method
-- Modding support
-- PCGamingWiki coverage
-- Save file structure
-- GPU vendor
-- Driver configuration
+GameAtlas cannot guarantee that a mod is compatible, that externally sourced instructions are correct, or that every game exposes enough metadata for every feature. Review previews and warnings, keep backups, and close games before changing files they may be using.
 
-GameAtlas will generally only show features that are relevant or available for the selected game or system.
-
----
-
-## Planned Expansion
-
-GameAtlas continues to expand in areas such as:
-
-- Deeper Linux gaming support
-- Additional launcher detection
-- More advanced performance diagnostics
-- Better controller troubleshooting
-- Expanded graphics driver diagnostics
-- More save and configuration management features
-- Additional modding integrations
-
-For future development plans, see [[Roadmap]].
+For planned work, see [[Roadmap]].

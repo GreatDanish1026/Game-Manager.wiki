@@ -6,6 +6,8 @@ Rather than focusing on a single metric, GameAtlas combines system information, 
 
 Performance diagnostics are intended to help narrow down the cause of an issue and guide troubleshooting. They do not replace in-game benchmarks or dedicated profiling tools.
 
+GameAtlas 2.4 also provides timed frame-presentation recording with PresentMon on Windows and MangoHud on Linux. See [[Performance Capture]] for setup, finalization, and comparison guidance.
+
 ---
 
 ## What Performance Diagnostics Looks At

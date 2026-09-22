@@ -1,38 +1,51 @@
 # GameAtlas
 
 ### Start Here
+
 - [[Home]]
 - [[Getting Started]]
 - [[Windows Installation|Installation-Windows]]
 - [[Linux Installation|Installation-Linux]]
 
 ### Library
+
 - [[Game Detection]]
 - [[Supported Launchers]]
-
-### Features
-- [[Features]]
 - [[Game Information]]
-- [[PCGamingWiki]]
-- [[RenoDX]]
-- [[Vortex]]
-- [[Save Management]]
+
+### Diagnostics
+
+- [[Diagnostics Center]]
+- [[Performance Diagnostics]]
+- [[Performance Capture]]
 - [[Clean Launch]]
 - [[Shader Cache Management]]
-- [[Performance Diagnostics]]
 - [[Controller Detection]]
 - [[Hardware Detection]]
 
+### Saves and Mods
+
+- [[Save Management]]
+- [[RenoDX]]
+- [[Vortex]]
+- [[Linux Mod Manager]]
+- [[Nexus Mods Integration]]
+
 ### Platforms
+
 - [[Windows]]
 - [[Linux]]
 
 ### Help
+
 - [[Settings]]
 - [[Troubleshooting]]
 - [[FAQ]]
+- [[Privacy and Security]]
 
 ### Project
+
+- [[Features]]
 - [[Roadmap]]
 - [[Contributing]]
 

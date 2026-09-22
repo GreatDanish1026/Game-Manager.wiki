@@ -292,11 +292,12 @@ See [[Vortex]].
 
 ## Does GameAtlas install Vortex mods?
 
-No.
+Platform behavior differs:
 
-GameAtlas identifies available Vortex support and provides useful links or information.
+- On Windows, GameAtlas detects Vortex support but leaves installation and deployment to the official Vortex application.
+- On Linux, GameAtlas 2.4 provides its own managed mod library with staged archive extraction, deployment preview, enable/disable controls, priority, profiles, verification, repair, and upgrades.
 
-Vortex itself handles mod installation and deployment.
+See [[Vortex]] and [[Linux Mod Manager]].
 
 ---
 
@@ -304,9 +305,9 @@ Vortex itself handles mod installation and deployment.
 
 Vortex is primarily a Windows-focused application.
 
-Some users run it through Wine or other compatibility solutions, but GameAtlas does not currently automate that workflow.
+Some users run it through Wine or other compatibility solutions, but GameAtlas does not automate that workflow. GameAtlas instead provides a Linux-native managed mod library.
 
-See [[Vortex]].
+See [[Vortex]] and [[Linux Mod Manager]].
 
 ---
 
@@ -788,9 +789,9 @@ It brings together information and utilities that are normally spread across mul
 
 ## Is GameAtlas a mod manager?
 
-No.
+On Linux, yes: GameAtlas 2.4 includes a managed mod library for local deployment. On Windows, GameAtlas surfaces modding resources and Vortex support while the official Vortex application handles deployment.
 
-GameAtlas can surface modding-related information such as Vortex and RenoDX support, but dedicated tools still handle actual mod deployment.
+See [[Linux Mod Manager]] and [[Nexus Mods Integration]].
 
 ---
 
